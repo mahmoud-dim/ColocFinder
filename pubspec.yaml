@@ -1,0 +1,28 @@
+name: colocfinder
+description: A Flutter app to help users find roommates and manage accounts.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.2
+  sqflite: ^2.3.0
+  path: ^1.8.3
+  path_provider: ^2.1.1
+  http: ^1.1.0
+  google_fonts: ^6.1.0
+  form_field_validator: ^1.1.0
+  flutter_signin_button: ^2.0.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+
